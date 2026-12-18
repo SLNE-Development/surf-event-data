@@ -1,0 +1,37 @@
+{
+  "displayName": "Collect-It-Event",
+  "description": "Schafft es die Community, alle sammelbaren Items, Fortschritte und Mobs in Minecraft zu sammeln?<br>Jeder Eintrag muss nur einmal für die gesamte Community gesammelt werden und erscheint anschließend im Museum am Spawn.<br>Sobald alle drei Kategorien vollständig sind, ist die Herausforderung geschafft.",
+  "startDate": "2026-12-20T00:00:00Z",
+  "endDate": "1970-01-01T00:00:00Z",
+  "gameServerIds": [
+    "00000000-0000-0000-0000-000000000000"
+  ],
+  "playtimeServer": "collect-it-event",
+  "stats": {
+    "uniquePlayers": 0,
+    "peakPlayers": 0
+  },
+  "features": [
+    {
+      "key": "homes",
+      "displayName": "Homes",
+      "additions": "/home"
+    },
+    {
+      "key": "tpa",
+      "displayName": "Teleportation",
+      "additions": "/tpa"
+    },
+    {
+      "key": "spawnCommand",
+      "displayName": "Spawn",
+      "additions": "/spawn"
+    }
+  ],
+  "associatedContent": [
+    "https://docs.castcrafter.de/collect-it-event"
+  ],
+  "active": false,
+  "done": false,
+  "_placeholderNote": "Nur Platzhalter, noch nicht gepflegt: startDate (Uhrzeit), endDate, gameServerIds, playtimeServer"
+}
