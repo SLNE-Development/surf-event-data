@@ -31,7 +31,7 @@
   "associatedContent": [
     "https://docs.castcrafter.de/collect-it-event"
   ],
-  "active": false,
+  "active": true,
   "done": false,
   "_placeholderNote": "Nur Platzhalter, noch nicht gepflegt: startDate (Uhrzeit), endDate"
 }
